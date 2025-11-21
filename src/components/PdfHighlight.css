@@ -1,0 +1,57 @@
+.pdf-custom-highlight{
+	background: #ffea8a !important;
+	color: #000 !important;
+	padding: 2px 4px !important;
+	border-radius: 3px !important;
+	box-shadow: 0 0 0 2px rgba(255,234,138,0.25) !important;
+}
+
+/* make pages easier to read */
+.react-pdf__Page{
+	margin: 18px auto !important;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+	background: #fff;
+}
+
+/* toolbar */
+.pdf-toolbar{
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	padding:10px 12px;
+	background: #f6f9ff;
+	border-bottom: 1px solid #d6e1fb;
+	position: sticky;
+	top: 0;
+	z-index: 20;
+}
+.pdf-toolbar-left{display:flex;gap:8px;align-items:center}
+.pdf-toolbar-right{display:flex;gap:12px;align-items:center}
+.pdf-search-input{padding:6px 8px;border:1px solid #cbdff8;border-radius:4px;min-width:260px}
+.pdf-btn{padding:6px 8px;border-radius:4px;border:1px solid #cbdff8;background:#fff;cursor:pointer}
+.pdf-page-indicator{font-weight:600}
+.pdf-search-count{color:#2b6cb0}
+.pdf-page-link{margin:0 6px;padding:4px 8px;border-radius:4px;border:1px solid #cbdff8;background:#fff;cursor:pointer}
+
+/* search highlight */
+.pdf-custom-search-highlight{background: #ffd8d8 !important;color:#000 !important;padding:2px 4px;border-radius:3px}
+.pdf-custom-search-current{box-shadow: 0 0 0 4px rgba(255,140,140,0.12);transition: box-shadow .2s}
+
+/* right side panel */
+.side-panel{
+	width:50%;
+	padding:20px;
+	height:100vh;
+	overflow:auto;
+	background: #fff;
+	box-shadow: -2px 0 8px rgba(19,38,63,0.04);
+	font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+	line-height:1.45;
+}
+.side-header{font-weight:700;margin-bottom:12px}
+.side-section{margin-bottom:14px}
+.side-title{margin:6px 0;font-size:14px}
+.side-body{white-space:pre-wrap;color:#222}
+.side-body.small{font-size:13px;color:#666}
+.ref-link{display:inline;border:none;background:transparent;color:#2b6cb0;cursor:pointer;padding:0 2px;font-weight:600}
+.ref-link:focus{outline:2px solid rgba(43,108,176,0.18);border-radius:3px}
